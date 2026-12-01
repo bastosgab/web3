@@ -186,6 +186,68 @@ body {
     transition: background 0.3s ease;
 }
 
+.quote-card {
+    max-width: 520px;
+    margin-top: 2rem;
+    padding: 1.5rem;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.quote-heading,
+.quote-values {
+    display: flex;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.quote-heading h2 {
+    margin: 0.25rem 0 0;
+}
+
+.quote-label,
+.quote-values span {
+    color: var(--text-secondary);
+    font-size: 0.85rem;
+}
+
+.quote-values {
+    margin: 2rem 0 1.5rem;
+}
+
+.quote-values div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+}
+
+.quote-values strong {
+    font-size: 1.5rem;
+}
+
+.quote-refresh {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.65rem 1rem;
+    color: #fff;
+    background: var(--primary-color);
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.quote-refresh:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+.quote-error {
+    color: #c0392b;
+}
+
 /* === RESPONSIVIDADE (MOBILE) === */
 @media (max-width: 768px) {
     .app-layout {
